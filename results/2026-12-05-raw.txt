@@ -1,0 +1,90 @@
+--- delay=0ms run 1
+crawl.resources        4021
+crawl.bytes            739050
+crawl.concurrency      16
+crawl.seconds          1.207
+crawl.requests_per_sec 3331
+store.ms               12.0
+sql.point_lookup_with_join           rows=1    p50_ms=0.004 p95_ms=0.005
+sql.students_per_cohort              rows=20   p50_ms=0.953 p95_ms=1.051
+sql.avg_grade_per_cohort_3way_join   rows=20   p50_ms=16.182 p95_ms=23.647
+live.point_lookup_2_requests            p50_ms=0.220 p95_ms=0.309
+live.avg_grade_per_cohort               needs every assignment, student and cohort: about one full crawl (1.207 s)
+revalidate.requests    4021
+revalidate.unchanged   4021
+revalidate.seconds     1.223
+--- delay=0ms run 2
+crawl.resources        4021
+crawl.bytes            739050
+crawl.concurrency      16
+crawl.seconds          1.253
+crawl.requests_per_sec 3208
+store.ms               17.9
+sql.point_lookup_with_join           rows=1    p50_ms=0.008 p95_ms=0.008
+sql.students_per_cohort              rows=20   p50_ms=1.169 p95_ms=1.850
+sql.avg_grade_per_cohort_3way_join   rows=20   p50_ms=15.517 p95_ms=25.606
+live.point_lookup_2_requests            p50_ms=0.207 p95_ms=0.286
+live.avg_grade_per_cohort               needs every assignment, student and cohort: about one full crawl (1.253 s)
+revalidate.requests    4021
+revalidate.unchanged   4021
+revalidate.seconds     1.236
+--- delay=0ms run 3
+crawl.resources        4021
+crawl.bytes            739050
+crawl.concurrency      16
+crawl.seconds          1.267
+crawl.requests_per_sec 3174
+store.ms               10.7
+sql.point_lookup_with_join           rows=1    p50_ms=0.004 p95_ms=0.004
+sql.students_per_cohort              rows=20   p50_ms=0.939 p95_ms=0.988
+sql.avg_grade_per_cohort_3way_join   rows=20   p50_ms=16.220 p95_ms=22.416
+live.point_lookup_2_requests            p50_ms=0.195 p95_ms=0.236
+live.avg_grade_per_cohort               needs every assignment, student and cohort: about one full crawl (1.267 s)
+revalidate.requests    4021
+revalidate.unchanged   4021
+revalidate.seconds     1.233
+--- delay=25ms run 1
+crawl.resources        4021
+crawl.bytes            739050
+crawl.concurrency      16
+crawl.seconds          7.057
+crawl.requests_per_sec 570
+store.ms               11.6
+sql.point_lookup_with_join           rows=1    p50_ms=0.004 p95_ms=0.007
+sql.students_per_cohort              rows=20   p50_ms=0.969 p95_ms=1.809
+sql.avg_grade_per_cohort_3way_join   rows=20   p50_ms=16.798 p95_ms=26.309
+live.point_lookup_2_requests            p50_ms=51.502 p95_ms=52.141
+live.avg_grade_per_cohort               needs every assignment, student and cohort: about one full crawl (7.057 s)
+revalidate.requests    4021
+revalidate.unchanged   4021
+revalidate.seconds     7.079
+--- delay=25ms run 2
+crawl.resources        4021
+crawl.bytes            739050
+crawl.concurrency      16
+crawl.seconds          6.923
+crawl.requests_per_sec 581
+store.ms               10.7
+sql.point_lookup_with_join           rows=1    p50_ms=0.004 p95_ms=0.019
+sql.students_per_cohort              rows=20   p50_ms=0.946 p95_ms=1.045
+sql.avg_grade_per_cohort_3way_join   rows=20   p50_ms=15.537 p95_ms=18.191
+live.point_lookup_2_requests            p50_ms=51.502 p95_ms=51.707
+live.avg_grade_per_cohort               needs every assignment, student and cohort: about one full crawl (6.923 s)
+revalidate.requests    4021
+revalidate.unchanged   4021
+revalidate.seconds     6.994
+--- delay=25ms run 3
+crawl.resources        4021
+crawl.bytes            739050
+crawl.concurrency      16
+crawl.seconds          6.990
+crawl.requests_per_sec 575
+store.ms               16.8
+sql.point_lookup_with_join           rows=1    p50_ms=0.008 p95_ms=0.010
+sql.students_per_cohort              rows=20   p50_ms=1.063 p95_ms=2.127
+sql.avg_grade_per_cohort_3way_join   rows=20   p50_ms=16.138 p95_ms=26.579
+live.point_lookup_2_requests            p50_ms=51.339 p95_ms=51.581
+live.avg_grade_per_cohort               needs every assignment, student and cohort: about one full crawl (6.990 s)
+revalidate.requests    4021
+revalidate.unchanged   4021
+revalidate.seconds     6.702
