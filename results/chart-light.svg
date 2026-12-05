@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title id="t">Same question, over the API and from the local copy</title>
+<desc id="d">At 25 ms per request, one student and its cohort takes 51.5 ms over the API and 0.004 ms from the local SQL copy. Average grade per cohort takes 6.99 s over the API and 16.1 ms from the local copy.</desc>
+<rect width="860" height="400" rx="12" fill="#ffffff"/>
+<text x="28" y="40" font-size="19" font-weight="600" fill="#191919">Same question, over the API and from the local copy</text>
+<text x="28" y="63" font-size="13" fill="#666666">Test API with 4,021 linked resources at 25 ms per request. Median of 3 runs. Log scale.</text>
+<circle cx="34" cy="92" r="6" fill="#257de0"/>
+<text x="46" y="96.5" font-size="13" fill="#191919">Local copy (SQL)</text>
+<circle cx="184" cy="92" r="6" fill="#f47230"/>
+<text x="196" y="96.5" font-size="13" fill="#191919">Live API</text>
+<line x1="250.0" y1="132" x2="250.0" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="250.0" y="358" font-size="12" text-anchor="middle" fill="#666666">0.001 ms</text>
+<line x1="331.4" y1="132" x2="331.4" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="331.4" y="358" font-size="12" text-anchor="middle" fill="#666666">0.01 ms</text>
+<line x1="412.9" y1="132" x2="412.9" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="412.9" y="358" font-size="12" text-anchor="middle" fill="#666666">0.1 ms</text>
+<line x1="494.3" y1="132" x2="494.3" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="494.3" y="358" font-size="12" text-anchor="middle" fill="#666666">1 ms</text>
+<line x1="575.7" y1="132" x2="575.7" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="575.7" y="358" font-size="12" text-anchor="middle" fill="#666666">10 ms</text>
+<line x1="657.1" y1="132" x2="657.1" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="657.1" y="358" font-size="12" text-anchor="middle" fill="#666666">100 ms</text>
+<line x1="738.6" y1="132" x2="738.6" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="738.6" y="358" font-size="12" text-anchor="middle" fill="#666666">1 s</text>
+<line x1="820.0" y1="132" x2="820.0" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="820.0" y="358" font-size="12" text-anchor="middle" fill="#666666">10 s</text>
+<line x1="250" y1="338" x2="820" y2="338" stroke="#c2c2c2" stroke-width="1"/>
+<text x="535.0" y="386" font-size="12" text-anchor="middle" fill="#666666">Time to answer (shorter is better)</text>
+<text x="28" y="187.5" font-size="14" font-weight="600" fill="#191919">One student and its cohort</text>
+<text x="28" y="205.5" font-size="12" fill="#666666">2 API requests vs 1 SQL join</text>
+<line x1="299.0" y1="189.5" x2="633.7" y2="189.5" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<text x="466.4" y="175.5" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">over 10,000× faster</text>
+<circle cx="299.0" cy="189.5" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="633.7" cy="189.5" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="299.0" y="216.5" font-size="13" text-anchor="middle" fill="#191919">0.004 ms</text>
+<text x="633.7" y="216.5" font-size="13" text-anchor="middle" fill="#191919">51.5 ms</text>
+<text x="28" y="290.5" font-size="14" font-weight="600" fill="#191919">Average grade per cohort</text>
+<text x="28" y="308.5" font-size="12" fill="#666666">every resource vs 1 SQL query</text>
+<line x1="592.6" y1="292.5" x2="807.3" y2="292.5" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<text x="699.9" y="278.5" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">about 430× faster</text>
+<circle cx="592.6" cy="292.5" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="807.3" cy="292.5" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="592.6" y="319.5" font-size="13" text-anchor="middle" fill="#191919">16.1 ms</text>
+<text x="807.3" y="319.5" font-size="13" text-anchor="middle" fill="#191919">6.99 s</text>
+</svg>

@@ -18,7 +18,32 @@ Full write-up: [alesanchezr.com/products/restdb](https://alesanchezr.com/product
 
 ## Results
 
-Test API: 4,021 linked resources (20 cohorts, 1,000 students, 3,000 assignments), 739 KB of JSON. Crawl concurrency: 16. Median of 3 runs.
+Test API: 4,021 linked resources (20 cohorts, 1,000 students, 3,000 assignments), 739 KB of JSON, 25 ms per request. Median of 3 runs.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="results/chart-dark.svg">
+  <img src="results/chart-light.svg" alt="Dumbbell chart on a log scale. One student and its cohort: 0.004 ms from the local copy, 51.5 ms over the API. Average grade per cohort: 16.1 ms from the local copy, 6.99 s over the API." width="860">
+</picture>
+
+### The same question, asked two ways
+
+| Question | Over the API | From the local copy (SQL) | Difference |
+|---|---|---|---|
+| One student and its cohort | 51.5 ms (2 requests) | 0.004 ms | over 10,000× faster |
+| Average grade per cohort | 6.99 s (every resource) | 16.1 ms | about 430× faster |
+
+### What the copy costs
+
+| Step | Time | Requests |
+|---|---|---|
+| Build the copy: crawl everything once | 6.99 s | 4,021 |
+| Save it to SQLite | 12 ms | 0 |
+| Keep it fresh: re-check every URL, nothing changed | 6.99 s | 4,021 |
+
+<details>
+<summary>All measurements, with and without added latency</summary>
+
+Crawl concurrency: 16.
 
 | | No added latency | 25 ms per request |
 |---|---|---|
@@ -32,6 +57,8 @@ Test API: 4,021 linked resources (20 cohorts, 1,000 students, 3,000 assignments)
 | Revalidate all 4,021 URLs, nothing changed | 1.23 s | 6.99 s |
 
 Raw output: [`results/2026-12-05-raw.txt`](results/2026-12-05-raw.txt)
+
+</details>
 
 ### What the numbers say
 
@@ -64,4 +91,5 @@ cargo build --release
 
 - `src/main.rs`: crawler, SQLite store, query timings, live-call baseline, revalidation pass.
 - `mock_api.py`: the linked test API with ETags.
-- `results/`: raw benchmark output.
+- `results/`: raw benchmark output and the chart.
+- `scripts/make_chart.py`: redraws the chart from the numbers above.
